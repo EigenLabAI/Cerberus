@@ -15,24 +15,24 @@
   },
   "devDependencies": {
     "@types/bun": "latest",
-    "@types/react": "^19.3.3"
+    "@types/react": "^19.3.4"
   },
   "peerDependencies": {
     "typescript": "^5"
   },
   "dependencies": {
-    "@ai-sdk/react": "^4.0.199",
+    "@ai-sdk/react": "^4.0.205",
     "@microsoft/signalr": "^11.0.0",
     "@cerberus/shared": "workspace:*",
-    "@opentui/core": "^0.9.17",
-    "@opentui/react": "^0.9.17",
+    "@opentui/core": "^0.9.18",
+    "@opentui/react": "^0.9.18",
     "ai": "^7.0.177",
     "date-fns": "^4.4.0",
-    "hono": "^5.0.0",
+    "hono": "^5.0.3",
     "opentui-spinner": "^0.0.7",
     "pretty-ms": "^10.0.0",
     "react": "^19.3.1",
-    "react-router": "^8.5.4",
+    "react-router": "^8.5.5",
     "zod": "^4.6.7"
   }
 }
