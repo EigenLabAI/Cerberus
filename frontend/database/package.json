@@ -13,7 +13,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "prisma": "^7.10.1"
+    "prisma": "^8.0.1"
   },
   "dependencies": {
     "@libsql/client": "^0.18.0",
